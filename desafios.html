@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeStart | Desafios</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="pagina-topo">
+        <nav class="menu">
+            <a class="logo" href="index.html">CodeStart</a>
+            <div class="links">
+                <a href="index.html">Inicio</a>
+                <a href="linguagens.html">Aprender</a>
+                <a href="biblioteca.html">Biblioteca</a>
+                <a href="ferramentas.html">Ferramentas</a>
+                <a href="contato.html">Contato</a>
+            </div>
+        </nav>
+
+        <section class="cabecalho-pagina">
+            <p class="etiqueta">Modo treino</p>
+            <h1>Desafios diarios de programacao</h1>
+            <p>Complete pequenas missoes todos os dias para manter sua sequencia e evoluir sem perder o progresso.</p>
+        </section>
+    </header>
+
+    <main>
+        <section class="secao dashboard">
+            <article class="painel status-jogador">
+                <p class="etiqueta">Conta</p>
+                <h2>Entre para salvar progresso</h2>
+                <p data-auth-message>Carregando login com Google...</p>
+                <div class="acoes-login">
+                    <div class="google-signin-slot"></div>
+                    <button type="button" class="botao-fantasma">Criar perfil gamer</button>
+                </div>
+
+                <div class="perfil-logado oculto" data-authenticated>
+                    <img data-user-picture src="" alt="">
+                    <div>
+                        <strong data-user-name>Visitante</strong>
+                        <span data-user-email>Progresso local ainda nao vinculado.</span>
+                    </div>
+                    <button type="button" class="botao-fantasma" data-logout>Sair</button>
+                </div>
+            </article>
+
+            <article class="painel progresso">
+                <p class="etiqueta">Progresso</p>
+                <div class="nivel-linha">
+                    <h2>Nivel 0</h2>
+                    <strong>0 XP</strong>
+                </div>
+                <div class="barra">
+                    <span style="width: 0%;"></span>
+                </div>
+                <p>Comece seu primeiro desafio para ganhar XP e liberar novos modulos.</p>
+            </article>
+        </section>
+
+        <section class="secao">
+            <div class="titulo-secao">
+                <p class="etiqueta">Sequencia</p>
+                <h2>Nao perca seus dias de estudo</h2>
+            </div>
+
+            <div class="dias">
+                <span class="feito">Seg</span>
+                <span class="feito">Ter</span>
+                <span class="feito">Qua</span>
+                <span class="hoje">Hoje</span>
+                <span>Sex</span>
+                <span>Sab</span>
+                <span>Dom</span>
+            </div>
+        </section>
+
+        <section class="secao">
+            <div class="titulo-secao">
+                <p class="etiqueta">Missoes do dia</p>
+                <h2>Complete 3 desafios para manter sua ofensiva</h2>
+            </div>
+
+            <div class="grade-desafios">
+                <article class="desafio-card">
+                    <div>
+                        <span class="tag">HTML</span>
+                        <h3>Monte um card de perfil</h3>
+                        <p>Crie uma estrutura com imagem, nome, descricao e link de contato.</p>
+                    </div>
+                    <strong>+120 XP</strong>
+                </article>
+
+                <article class="desafio-card">
+                    <div>
+                        <span class="tag">CSS</span>
+                        <h3>Deixe o card responsivo</h3>
+                        <p>Use flexbox ou grid para o layout funcionar bem no celular.</p>
+                    </div>
+                    <strong>+160 XP</strong>
+                </article>
+
+                <article class="desafio-card">
+                    <div>
+                        <span class="tag">Logica</span>
+                        <h3>Resolva uma condicao</h3>
+                        <p>Escreva a regra: se a nota for maior ou igual a 7, o aluno passou.</p>
+                    </div>
+                    <strong>+100 XP</strong>
+                </article>
+            </div>
+        </section>
+
+        <section class="secao destaque">
+            <div>
+                <h2>Teste rapido</h2>
+                <p>Depois de completar as missoes, responda perguntas para revisar o que aprendeu hoje.</p>
+            </div>
+            <a class="botao" href="perguntas.html">Ir para perguntas</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Feito com HTML e CSS | CodeStart</p>
+    </footer>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="auth-config.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

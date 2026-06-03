@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeStart | Perguntas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="pagina-topo">
+        <nav class="menu">
+            <a class="logo" href="index.html">CodeStart</a>
+            <div class="links">
+                <a href="index.html">Inicio</a>
+                <a href="linguagens.html">Aprender</a>
+                <a href="biblioteca.html">Biblioteca</a>
+                <a href="ferramentas.html">Ferramentas</a>
+                <a href="contato.html">Contato</a>
+            </div>
+        </nav>
+
+        <section class="cabecalho-pagina">
+            <p class="etiqueta">Quiz code</p>
+            <h1>Perguntas para aprender programacao</h1>
+            <p>Um treino parecido com app de estudos: pergunta curta, alternativas e feedback visual para revisar o conteudo.</p>
+        </section>
+    </header>
+
+    <main>
+        <section class="secao quiz-layout">
+            <aside class="painel placar">
+                <p class="etiqueta">Sessao atual</p>
+                <h2>5 perguntas</h2>
+                <div class="barra">
+                    <span style="width: 40%;"></span>
+                </div>
+                <p>2 de 5 respondidas no treino de hoje.</p>
+                <p data-auth-message>Carregando login com Google...</p>
+                <div class="google-signin-slot"></div>
+                <div class="perfil-logado compacto oculto" data-authenticated>
+                    <img data-user-picture src="" alt="">
+                    <div>
+                        <strong data-user-name>Visitante</strong>
+                        <span data-user-email>Progresso local ainda nao vinculado.</span>
+                    </div>
+                    <button type="button" class="botao-fantasma" data-logout>Sair</button>
+                </div>
+            </aside>
+
+            <section class="quiz-card">
+                <div class="quiz-topo">
+                    <span class="tag">HTML</span>
+                    <strong>+80 XP</strong>
+                </div>
+                <h2>Qual tag cria o titulo principal de uma pagina?</h2>
+
+                <div class="alternativas">
+                    <button type="button">&lt;p&gt;</button>
+                    <button type="button" class="correta">&lt;h1&gt;</button>
+                    <button type="button">&lt;section&gt;</button>
+                    <button type="button">&lt;footer&gt;</button>
+                </div>
+
+                <p class="feedback">Resposta correta: `&lt;h1&gt;` representa o titulo mais importante da pagina.</p>
+            </section>
+        </section>
+
+        <section class="secao">
+            <div class="titulo-secao">
+                <p class="etiqueta">Fila de treino</p>
+                <h2>Proximas perguntas</h2>
+            </div>
+
+            <div class="grade-dupla">
+                <article class="painel pergunta-mini">
+                    <span class="tag">CSS</span>
+                    <h3>Qual propriedade muda a cor do texto?</h3>
+                    <p>Treino de propriedades basicas de estilo.</p>
+                </article>
+
+                <article class="painel pergunta-mini">
+                    <span class="tag">JavaScript</span>
+                    <h3>Para que serve uma variavel?</h3>
+                    <p>Treino de logica e armazenamento de valores.</p>
+                </article>
+
+                <article class="painel pergunta-mini">
+                    <span class="tag">Logica</span>
+                    <h3>Quando usamos uma condicao?</h3>
+                    <p>Treino de decisoes com if e else.</p>
+                </article>
+
+                <article class="painel pergunta-mini">
+                    <span class="tag">Web</span>
+                    <h3>O que o navegador faz?</h3>
+                    <p>Treino sobre como paginas aparecem na tela.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="secao destaque">
+            <div>
+                <h2>Mantenha o combo</h2>
+                <p>Responda pelo menos uma pergunta por dia para manter sua sequencia ativa.</p>
+            </div>
+            <a class="botao" href="desafios.html">Ver desafios diarios</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Feito com HTML e CSS | CodeStart</p>
+    </footer>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="auth-config.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeStart | Tags HTML</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="pagina-topo">
+        <nav class="menu">
+            <a class="logo" href="index.html">CodeStart</a>
+            <div class="links">
+                <a href="index.html">Inicio</a>
+                <a href="linguagens.html">Aprender</a>
+                <a class="ativo" href="biblioteca.html">Biblioteca</a>
+                <a href="linguagens-programacao.html">Linguagens Wiki</a>
+                <a href="contato.html">Contato</a>
+            </div>
+        </nav>
+
+        <section class="cabecalho-pagina">
+            <p class="etiqueta">HTML wiki</p>
+            <h1>Tags HTML explicadas individualmente</h1>
+            <p>Cada bloco tem varias linhas para explicar uso, importancia, exemplo mental e cuidado principal.</p>
+        </section>
+    </header>
+
+    <main>
+        <section class="secao biblioteca-lista">
+            <article class="verbete">
+                <h2>&lt;h1&gt;</h2>
+                <ol class="linhas-info">
+                    <li>A tag &lt;h1&gt; representa o titulo principal de uma pagina ou area importante.</li>
+                    <li>Normalmente existe apenas um &lt;h1&gt; principal em cada pagina para manter a hierarquia clara.</li>
+                    <li>Ela ajuda pessoas e mecanismos de busca a entenderem qual e o assunto central do conteudo.</li>
+                    <li>Visualmente costuma aparecer maior, mas tamanho deve ser controlado pelo CSS.</li>
+                    <li>Nao deve ser usada apenas para deixar texto grande, porque ela tem significado semantico.</li>
+                    <li>Depois dela, use &lt;h2&gt;, &lt;h3&gt; e outros niveis para organizar subtitulos.</li>
+                    <li>Um bom &lt;h1&gt; e direto, especifico e combina com o titulo da pagina.</li>
+                    <li>Exemplo: em uma pagina sobre HTML, o &lt;h1&gt; poderia ser "Aprenda HTML do zero".</li>
+                </ol>
+            </article>
+
+            <article class="verbete">
+                <h2>&lt;p&gt;</h2>
+                <ol class="linhas-info">
+                    <li>A tag &lt;p&gt; cria um paragrafo de texto comum dentro da pagina.</li>
+                    <li>Ela e usada para explicacoes, descricoes, apresentacoes e blocos de leitura.</li>
+                    <li>Cada &lt;p&gt; deve conter uma ideia ou trecho de texto relacionado.</li>
+                    <li>O navegador adiciona espacamento padrao antes e depois, mas o CSS pode mudar isso.</li>
+                    <li>Nao e ideal colocar listas, titulos ou grandes estruturas dentro de um paragrafo.</li>
+                    <li>Textos bem divididos em paragrafos ficam mais faceis de ler no celular.</li>
+                    <li>Em sites profissionais, paragrafos trabalham junto com titulos para criar ritmo visual.</li>
+                    <li>Exemplo: use &lt;p&gt; para explicar o objetivo de uma secao do seu site.</li>
+                </ol>
+            </article>
+
+            <article class="verbete">
+                <h2>&lt;a&gt;</h2>
+                <ol class="linhas-info">
+                    <li>A tag &lt;a&gt; cria links para outras paginas, arquivos, secoes ou sites externos.</li>
+                    <li>O atributo href informa para onde o usuario sera levado quando clicar.</li>
+                    <li>Ela pode apontar para arquivos locais como contato.html ou para enderecos completos da web.</li>
+                    <li>O texto do link deve explicar claramente o destino, evitando frases vagas demais.</li>
+                    <li>Com target="_blank", o link abre em uma nova aba do navegador.</li>
+                    <li>Links sao essenciais para navegacao entre paginas, como o menu deste projeto.</li>
+                    <li>Tambem podem envolver cards inteiros quando a intencao e transformar o card em atalho.</li>
+                    <li>Exemplo: &lt;a href="projetos.html"&gt;Ver projetos&lt;/a&gt;.</li>
+                </ol>
+            </article>
+
+            <article class="verbete">
+                <h2>&lt;img&gt;</h2>
+                <ol class="linhas-info">
+                    <li>A tag &lt;img&gt; exibe imagens dentro da pagina, como fotos, logos e ilustracoes.</li>
+                    <li>O atributo src guarda o caminho da imagem que sera carregada.</li>
+                    <li>O atributo alt descreve a imagem para acessibilidade e para quando ela nao carregar.</li>
+                    <li>Ela nao tem tag de fechamento, porque seu conteudo vem do arquivo indicado no src.</li>
+                    <li>Imagens muito pesadas deixam o site lento, entao tamanho e compressao importam.</li>
+                    <li>CSS pode controlar largura, altura, borda, corte e posicionamento da imagem.</li>
+                    <li>Use imagens que ajudam o usuario a entender o conteudo, nao apenas decoracao aleatoria.</li>
+                    <li>Exemplo: &lt;img src="foto.png" alt="Pessoa programando"&gt;.</li>
+                </ol>
+            </article>
+
+            <article class="verbete">
+                <h2>&lt;section&gt;</h2>
+                <ol class="linhas-info">
+                    <li>A tag &lt;section&gt; cria uma secao tematica dentro da pagina.</li>
+                    <li>Ela e boa para separar blocos como inicio, projetos, contato ou perguntas frequentes.</li>
+                    <li>Uma section geralmente possui um titulo para mostrar qual assunto esta sendo tratado.</li>
+                    <li>Ela ajuda a organizar a estrutura semantica do documento HTML.</li>
+                    <li>Nao deve ser usada para qualquer caixa visual sem significado; nesses casos, div pode servir.</li>
+                    <li>Em paginas longas, varias sections tornam o codigo mais facil de entender.</li>
+                    <li>CSS pode transformar uma section em grade, faixa, bloco escuro ou area destacada.</li>
+                    <li>Exemplo: uma section pode guardar todos os cards de linguagens de programacao.</li>
+                </ol>
+            </article>
+
+            <article class="verbete">
+                <h2>&lt;form&gt;</h2>
+                <ol class="linhas-info">
+                    <li>A tag &lt;form&gt; cria um formulario para receber dados do usuario.</li>
+                    <li>Ela pode conter inputs, labels, textareas, selects, checkboxes e botoes.</li>
+                    <li>Em sites reais, o formulario geralmente envia informacoes para um servidor.</li>
+                    <li>O atributo action define o destino do envio, e method define o tipo de envio.</li>
+                    <li>Mesmo sem backend, formularios ajudam a montar telas de contato e cadastro visual.</li>
+                    <li>Labels sao importantes porque indicam o significado de cada campo.</li>
+                    <li>Um formulario bom tem campos claros, poucos obstaculos e mensagens compreensiveis.</li>
+                    <li>Exemplo: a pagina contato.html usa form para simular uma area de mensagem.</li>
+                </ol>
+            </article>
+
+            <article class="verbete">
+                <h2>&lt;input&gt;</h2>
+                <ol class="linhas-info">
+                    <li>A tag &lt;input&gt; cria campos curtos para o usuario preencher ou selecionar.</li>
+                    <li>O atributo type muda o comportamento, como text, email, password, number ou checkbox.</li>
+                    <li>Ela e muito usada em login, cadastro, busca, filtros e formularios de contato.</li>
+                    <li>O atributo placeholder mostra uma dica dentro do campo antes do usuario digitar.</li>
+                    <li>O atributo id permite conectar o input a uma label pelo atributo for.</li>
+                    <li>Validacoes basicas podem acontecer pelo proprio tipo, como type="email".</li>
+                    <li>CSS pode estilizar borda, fundo, cor do texto, foco e tamanho do campo.</li>
+                    <li>Exemplo: &lt;input type="email" placeholder="voce@email.com"&gt;.</li>
+                </ol>
+            </article>
+
+            <article class="verbete">
+                <h2>&lt;button&gt;</h2>
+                <ol class="linhas-info">
+                    <li>A tag &lt;button&gt; cria um botao clicavel dentro da interface.</li>
+                    <li>Ela pode enviar formularios, abrir menus, iniciar acoes ou funcionar com JavaScript.</li>
+                    <li>O atributo type="button" evita envio automatico quando o botao esta dentro de um form.</li>
+                    <li>O atributo type="submit" envia o formulario quando existe uma acao configurada.</li>
+                    <li>O texto do botao deve dizer claramente o que acontece ao clicar.</li>
+                    <li>Botao nao e igual a link: link navega, botao executa acao.</li>
+                    <li>No seu site, botoes aparecem em desafios, perguntas, contato e login visual.</li>
+                    <li>Exemplo: &lt;button type="button"&gt;Comecar desafio&lt;/button&gt;.</li>
+                </ol>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Feito com HTML e CSS | CodeStart</p>
+    </footer>
+</body>
+</html>
